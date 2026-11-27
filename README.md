@@ -1,9 +1,9 @@
 # Author
 
-- **Name:** Juan Vicente Herrera Ruiz de Alejo
-- **GitHub:** [@juanviz](https://github.com/juanviz)
-- **Role:** Author and Maintainer
-- **Affiliation:** ICAI - Universidad Pontificia Comillas
+- **Name:** Javier Escobar Serrano
+- **GitHub:** [@JES0406](https://github.com/JES0406)
+- **Role:** Co-Author and Prompter
+- **Affiliation:** BICAI - Disco Club in Madrid
 
 # License
 
